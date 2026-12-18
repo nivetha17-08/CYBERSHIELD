@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CyberShield - Cyber Attack Awareness</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #08152e, #172554);
+            margin: 20px;
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(120deg, #1e3a8a, #6d28d9);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #00000055;
+        }
+
+        header h1 {
+            font-size: 45px;
+            color: #67e8f9;
+        }
+
+        header h3 {
+            color: #ddd6fe;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 18px;
+            text-align: center;
+            margin: 20px 0;
+            border-radius: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        h2 {
+            color: #38bdf8;
+        }
+
+        h3 {
+            color: #c4b5fd;
+        }
+
+        .box {
+            background-color: #172554;
+            padding: 25px;
+            margin: 20px 0;
+            border: 1px solid #334e83;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #00000033;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+            box-shadow: 0 5px 20px #0ea5e955;
+        }
+
+        p {
+            color: #dbeafe;
+        }
+
+        li {
+            color: #e0e7ff;
+            margin: 8px 0;
+        }
+
+        button {
+            background: linear-gradient(120deg, #2563eb, #7c3aed);
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: linear-gradient(120deg, #0ea5e9, #9333ea);
+            transform: scale(1.05);
+        }
+
+        .box a {
+            color: #67e8f9;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .box a:hover {
+            color: #c4b5fd;
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 1px solid #334e83;
+            margin: 30px 0;
+        }
+
+        footer {
+            background: linear-gradient(120deg, #1e3a8a, #4c1d95);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 12px;
+        }
+
+        body.dark {
+            background: #e2e8f0;
+            color: #172554;
+        }
+
+        body.dark .box {
+            background: white;
+            color: #172554;
+            border-color: #cbd5e1;
+        }
+
+        body.dark p,
+        body.dark li {
+            color: #334155;
+        }
+
+        body.dark h2 {
+            color: #1d4ed8;
+        }
+
+        body.dark h3 {
+            color: #6d28d9;
+        }
+
+        body.dark nav {
+            background: #cbd5e1;
+        }
+
+        body.dark nav a {
+            color: #172554;
+        }
+
+        body.dark header,
+        body.dark footer {
+            color: white;
+        }
+
+        @media screen and (max-width: 600px) {
+            body {
+                margin: 10px;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .box {
+                padding: 18px;
+            }
+        }
+    </style>
+
+    <script>
+        function welcome() {
+            alert("Welcome to CyberShield!");
+        }
+
+        function changeMode() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</head>
+
+<body onload="welcome()">
+
+<header>
+    <h1>CyberShield</h1>
+    <h3>Cyber Attack Awareness</h3>
+    <p>Stay Aware. Stay Protected.</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#attacks">Attacks</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#safety">Safety Tips</a>
+</nav>
+
+<center>
+    <br>
+    <button onclick="changeMode()">Change Theme</button>
+</center>
+
+<div class="box" id="home">
+    <h2>Welcome to CyberShield!</h2>
+
+    <p>
+        Understand common cyber attacks and learn simple
+        ways to protect your personal information,
+        devices and online accounts.
+    </p>
+
+    <button onclick="alert('Stay Safe Online!')">
+        Explore Cyber Security
+    </button>
+</div>
+
+<div class="box">
+    <h2>About CyberShield</h2>
+
+    <h3>Threat Awareness</h3>
+    <p>Recognize common online threats.</p>
+
+    <h3>Digital Protection</h3>
+    <p>Learn safer ways to use technology.</p>
+
+    <h3>Risk Prevention</h3>
+    <p>Reduce risks with simple security habits.</p>
+</div>
+
+<h2 id="attacks">Five Major Cyber Attacks</h2>
+
+<div class="box">
+    <h3>1. Phishing Attack</h3>
+    <p>
+        Phishing uses fake emails, messages or websites
+        to trick people into sharing private information.
+    </p>
+    <a href="#phishing">Read More</a>
+</div>
+
+<div class="box">
+    <h3>2. Malware Attack</h3>
+    <p>
+        Malware is harmful software designed to damage
+        devices or access information without permission.
+    </p>
+    <a href="#malware">Read More</a>
+</div>
+
+<div class="box">
+    <h3>3. Ransomware Attack</h3>
+    <p>
+        Ransomware locks or encrypts files and demands
+        payment to restore access.
+    </p>
+    <a href="#ransomware">Read More</a>
+</div>
+
+<div class="box">
+    <h3>4. DDoS Attack</h3>
+    <p>
+        DDoS sends too much traffic to a website
+        and makes it unavailable for users.
+    </p>
+    <a href="#ddos">Read More</a>
+</div>
+
+<div class="box">
+    <h3>5. SQL Injection Attack</h3>
+    <p>
+        SQL Injection affects website databases
+        through unsafe user input.
+    </p>
+    <a href="#sql">Read More</a>
+</div>
+
+<hr>
+
+<div class="box" id="phishing">
+    <h2>1. Phishing Attack</h2>
+
+    <p>
+        A phishing attack uses fake emails, messages
+        or websites to trick people into sharing
+        private information.
+    </p>
+
+    <h3>What is Phishing Attack?</h3>
+    <p>
+        Phishing messages pretend to come from trusted
+        organizations. They may create urgency,
+        offer rewards or ask for personal details.
+    </p>
+
+    <h3>How can it happen?</h3>
+    <p>
+        Attackers send fake emails or messages.
+        They may ask people to click links
+        and enter their personal information.
+    </p>
+
+    <h3>Warning Signs</h3>
+    <ul>
+        <li>Unknown emails and messages.</li>
+        <li>Suspicious links.</li>
+        <li>Messages asking for passwords.</li>
+        <li>Fake offers and rewards.</li>
+    </ul>
+
+    <h3>Simple Example</h3>
+    <p>
+        A person receives a fake bank message asking
+        them to click a link and verify their account.
+    </p>
+
+    <h3>Prevention Methods</h3>
+    <ul>
+        <li>Do not click unknown links.</li>
+        <li>Check the sender's email address.</li>
+        <li>Never share passwords or OTPs.</li>
+        <li>Use trusted websites.</li>
+    </ul>
+
+    <a href="#attacks">Back to all five cyber attacks</a>
+</div>
+
+<div class="box" id="malware">
+    <h2>2. Malware Attack</h2>
+
+    <p>
+        Malware is harmful software designed to disrupt
+        a device, spy on activity or access information
+        without permission.
+    </p>
+
+    <h3>What is Malware Attack?</h3>
+    <p>
+        Malware is a type of harmful software that
+        can affect computers and mobile devices.
+    </p>
+
+    <h3>How can it happen?</h3>
+    <p>
+        Malware can enter a device through unsafe
+        downloads, infected attachments, harmful
+        websites or USB devices.
+    </p>
+
+    <h3>Warning Signs</h3>
+    <ul>
+        <li>Unexpected pop-ups.</li>
+        <li>Device becomes very slow.</li>
+        <li>Unknown applications appear.</li>
+        <li>Security software shows warnings.</li>
+    </ul>
+
+    <h3>Simple Example</h3>
+    <p>
+        A person downloads an untrusted application.
+        Later, unwanted pop-ups appear on the device.
+    </p>
+
+    <h3>Prevention Methods</h3>
+    <ul>
+        <li>Download apps from trusted sources.</li>
+        <li>Keep software updated.</li>
+        <li>Use antivirus software.</li>
+        <li>Avoid unknown attachments and downloads.</li>
+    </ul>
+
+    <a href="#attacks">Back to all five cyber attacks</a>
+</div>
+
+<div class="box" id="ransomware">
+    <h2>3. Ransomware Attack</h2>
+
+    <p>
+        Ransomware is a type of malware that locks
+        or encrypts files and demands payment
+        to restore access.
+    </p>
+
+    <h3>What is Ransomware Attack?</h3>
+    <p>
+        Ransomware is harmful software that locks
+        computer files and asks the user to pay money
+        to get them back.
+    </p>
+
+    <h3>How can it happen?</h3>
+    <p>
+        Ransomware can enter through malicious
+        attachments, unsafe downloads or software
+        weaknesses. It can affect personal devices,
+        schools, hospitals and businesses.
+    </p>
+
+    <h3>Warning Signs</h3>
+    <ul>
+        <li>Files cannot be opened.</li>
+        <li>File names suddenly change.</li>
+        <li>A message asks for money.</li>
+        <li>Computer folders become unavailable.</li>
+    </ul>
+
+    <h3>Simple Example</h3>
+    <p>
+        A company finds that employees cannot open
+        important files. A message appears asking
+        them to pay money to restore the files.
+    </p>
+
+    <h3>Prevention Methods</h3>
+    <ul>
+        <li>Take regular backups.</li>
+        <li>Update software regularly.</li>
+        <li>Avoid unknown links and attachments.</li>
+        <li>Use antivirus software.</li>
+        <li>Contact an IT professional if an attack happens.</li>
+    </ul>
+
+    <a href="#attacks">Back to all five cyber attacks</a>
+</div>
+
+<div class="box" id="ddos">
+    <h2>4. DDoS Attack</h2>
+
+    <p>
+        DDoS stands for Distributed Denial-of-Service.
+        It sends too much traffic to a website
+        and makes it unavailable for normal users.
+    </p>
+
+    <h3>What is DDoS Attack?</h3>
+    <p>
+        Many devices send requests to the same website
+        at the same time. The website may become slow
+        or stop working.
+    </p>
+
+    <h3>How can it happen?</h3>
+    <p>
+        Many devices send a large number of requests
+        to an online service. The server cannot handle
+        all the requests properly.
+    </p>
+
+    <h3>Warning Signs</h3>
+    <ul>
+        <li>Website becomes very slow.</li>
+        <li>Website is not available.</li>
+        <li>Sudden increase in network traffic.</li>
+        <li>Hosting provider reports unusual traffic.</li>
+    </ul>
+
+    <h3>Simple Example</h3>
+    <p>
+        A website receives too many requests at the
+        same time. Normal users cannot access it.
+    </p>
+
+    <h3>Prevention Methods</h3>
+    <ul>
+        <li>Use DDoS protection services.</li>
+        <li>Monitor network traffic.</li>
+        <li>Set up security alerts.</li>
+        <li>Contact the hosting provider during an attack.</li>
+    </ul>
+
+    <a href="#attacks">Back to all five cyber attacks</a>
+</div>
+
+<div class="box" id="sql">
+    <h2>5. SQL Injection Attack</h2>
+
+    <p>
+        SQL Injection happens when a website handles
+        database input unsafely and allows that input
+        to interfere with database queries.
+    </p>
+
+    <h3>What is SQL Injection Attack?</h3>
+    <p>
+        It is an attack that affects the database
+        through unsafe user input. It may expose
+        or change private information.
+    </p>
+
+    <h3>How can it happen?</h3>
+    <p>
+        Websites use databases to store information.
+        Attackers enter harmful input in website forms
+        to access private data.
+    </p>
+
+    <h3>Warning Signs</h3>
+    <ul>
+        <li>Unexpected database errors appear.</li>
+        <li>Private information is displayed.</li>
+        <li>Website shows unusual results.</li>
+    </ul>
+
+    <h3>Simple Example</h3>
+    <p>
+        A person enters unsafe input in a website form.
+        The website displays private information
+        because it is not properly protected.
+    </p>
+
+    <h3>Prevention Methods</h3>
+    <ul>
+        <li>Use prepared statements.</li>
+        <li>Validate user input.</li>
+        <li>Protect database information.</li>
+        <li>Give limited database permissions.</li>
+    </ul>
+
+    <a href="#attacks">Back to all five cyber attacks</a>
+</div>
+
+<hr>
+
+<h2 id="solutions">Examples and Protection</h2>
+
+<div class="box">
+    <h3>Phishing</h3>
+    <p>Example: A fake bank message asks you to verify your account.</p>
+    <p>Protection: Check the sender and never share your OTP or password.</p>
+
+    <h3>Malware</h3>
+    <p>Example: An untrusted download installs harmful software.</p>
+    <p>Protection: Download apps from trusted sources.</p>
+
+    <h3>Ransomware</h3>
+    <p>Example: A person cannot open important files.</p>
+    <p>Protection: Keep regular backups and update software.</p>
+
+    <h3>DDoS</h3>
+    <p>Example: A website becomes unavailable due to too much traffic.</p>
+    <p>Protection: Use traffic monitoring and DDoS protection.</p>
+
+    <h3>SQL Injection</h3>
+    <p>Example: A website displays private database information.</p>
+    <p>Protection: Use prepared statements and validate input.</p>
+</div>
+
+<div class="box" id="safety">
+    <h2>How to Stay Safe Online</h2>
+
+    <p>Follow these basic cybersecurity habits every day.</p>
+
+    <ul>
+        <li>Use strong and unique passwords.</li>
+        <li>Enable two-factor authentication.</li>
+        <li>Avoid suspicious links and attachments.</li>
+        <li>Keep your phone and computer updated.</li>
+        <li>Download apps only from trusted sources.</li>
+        <li>Take regular backups.</li>
+        <li>Never share passwords or OTPs.</li>
+        <li>Use secure Wi-Fi networks.</li>
+    </ul>
+
+    <button onclick="alert('Thank you for learning Cyber Security! Stay Safe!')">
+        Finish
+    </button>
+</div>
+
+<footer>
+    <h2>CyberShield</h2>
+    <p>Learn • Understand • Protect</p>
+    <p>Copyright 2026 CyberShield | Cyber Attack Awareness</p>
+    <p>Educational information only. Use cybersecurity knowledge responsibly.</p>
+</footer>
+
+</body>
+</html>
